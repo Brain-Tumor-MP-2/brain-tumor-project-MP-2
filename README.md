@@ -1,8 +1,11 @@
 # Leakage-Aware and Explainable Brain Tumor MRI Classification
 
 Major Project II, B.Tech Computer Engineering.
+ - Team memebers
+ - K Praveen Kumar
+ - Ishika kaur 
+ - shreesha  
 
-<<<<<<< HEAD
 =======
 4-class classification of brain MRI slices (**glioma, meningioma, notumor, pituitary**)
 with a duplicate/leakage audit, a leakage-free split, calibration, Grad-CAM
