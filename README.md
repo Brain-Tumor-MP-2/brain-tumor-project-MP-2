@@ -4,7 +4,7 @@ Major Project II, B.Tech Computer Engineering.
  - Team memebers
  - K Praveen Kumar
  - Ishika kaur 
- - shreesha  
+ - shireesha  
 
 
 4-class classification of brain MRI slices (**glioma, meningioma, notumor, pituitary**)
